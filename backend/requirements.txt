@@ -1,0 +1,17 @@
+flask
+Flask-SQLAlchemy
+Flask-CORS
+python-dotenv
+Werkzeug
+SQLAlchemy
+scikit-learn
+torch
+transformers
+nltk
+PyPDF2
+python-docx
+requests
+beautifulsoup4
+matplotlib
+# Remove any additional dependencies related to stylometry
+
